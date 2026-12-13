@@ -1,0 +1,11 @@
+{
+  "title": "ORDIS: A Governed AI Architecture for Accountable Autonomy",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "ORDIS is a governed autonomous AI architecture that runs on its owner's hardware with local models. It separates intelligence from authority: models propose, an independent control layer decides. This article describes the Third Flag thesis of accountable autonomy, the invariants that make it testable, the V2 Agentic Plane, the safety and threat model, the self-improvement loop and its measured results, and the system's stated limitations.",
+  "creators": [{"name": "Leba, Uğur Can", "orcid": "0009-0004-2181-5409", "affiliation": "SoundByGAIA"}],
+  "keywords": ["AI governance", "agentic AI", "accountable autonomy", "AI safety", "verification", "local AI"],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "1.0"
+}

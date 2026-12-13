@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you cite this article, please use the metadata below."
+title: "ORDIS: A Governed AI Architecture for Accountable Autonomy"
+type: report
+authors:
+  - family-names: Leba
+    given-names: Uğur Can
+    orcid: "https://orcid.org/0009-0004-2181-5409"
+    affiliation: SoundByGAIA
+version: "1.0"
+date-released: 2026-12-13
+license: CC-BY-4.0
+keywords: [AI governance, agentic AI, accountable autonomy, AI safety, verification, local AI]
