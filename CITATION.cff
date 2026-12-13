@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-2181-5409"
     affiliation: SoundByGAIA
 version: "1.0"
+doi: 10.5281/zenodo.25155844
 date-released: 2026-12-13
 license: CC-BY-4.0
 keywords: [AI governance, agentic AI, accountable autonomy, AI safety, verification, local AI]

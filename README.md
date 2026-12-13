@@ -1,5 +1,7 @@
 # ORDIS: A Governed AI Architecture for Accountable Autonomy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25155844.svg)](https://doi.org/10.5281/zenodo.25155844)
+
 **Uğur Can Leba** · SoundByGAIA · ORCID [0009-0004-2181-5409](https://orcid.org/0009-0004-2181-5409)
 Technical article · Version 1.0 · December 2026
 
@@ -222,6 +224,10 @@ The source code is not public; the reproduction guide gives the commands but not
 ## 11. Conclusion
 
 ORDIS's claim is that what matters is not a stronger model but the accountability architecture built around a model. The architectural part (a closed execution chain, evidence and proof, safe recovery, governed memory) is backed by tests. The self-improvement part is a defined, bounded and running experiment; its measured results do not yet show a net improvement. By the Third Flag's own principle, the difference between the two is not hidden; it is shown with evidence.
+
+## How to cite
+
+Leba, U. C. (2026). *ORDIS: A Governed AI Architecture for Accountable Autonomy* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25155844
 
 ## References
 
